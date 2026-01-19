@@ -1,0 +1,440 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* ₊˚｡⋆❆⋆｡˚₊-ice effect-₊˚｡⋆❆⋆｡˚₊ */
+
+body::after {
+  content: "";
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 25vh;
+
+  background: linear-gradient(
+    to top,
+    #dff1ff,
+    transparent
+  );
+
+  pointer-events: none;
+  z-index: 3;
+}
+
+.end {
+    position: relative;
+    left: 63%;
+    top: -10%;
+    font-size: 10px;
+}
+
+
+/* Timeline Header */
+.timeline-header {
+  position: fixed;
+  top: 39%;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  background: transparent;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+  z-index: 100;
+}
+
+.arrow {
+  font-size: 30px;
+  margin-right: 20px;
+    color:  #455677;
+}
+
+.year {
+  font-size: 25px;
+  font-weight: bolder;
+  color:  #455677;
+}
+
+/* ₊˚｡⋆❆⋆｡˚₊-snow effect-₊˚｡⋆❆⋆｡˚₊*/ 
+#snow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 201;
+}
+.snowflake {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: rgba(230,255,255, 0.9);
+  border-radius: 50%;
+  filter: blur(1.6px);
+}
+
+@keyframes fall {
+  from {
+    transform: translateY(-10px) translateX(0);
+  }
+  to {
+    transform: translateY(100vh) translateX(40px);
+  }
+}
+
+
+/* Horizontal Scroll */
+.scroll-container {
+  display: flex;
+  height: 100vh;
+  padding-top: 50px;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+    position: relative;
+    
+/* Gradient across entire scrollable width */
+  background: linear-gradient(
+    1deg,
+    lightblue 0%,
+    #687691 0.2%,
+    white 6%,
+    #c2d7f3 100%
+  );
+  background-size: 100% 100%; /* ensures full coverage */
+    background-repeat: no-repeat;
+}
+
+
+
+    
+/* ₊˚｡❆⛸️ skating scratches ₊˚｡❆⛸️ 
+
+.scroll-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+
+  background:
+    repeating-linear-gradient(
+      120deg,
+      rgba(100,255,255,0.08) 0px,
+      rgba(100,255,255,0.08) 1px,
+      transparent 14px,
+      transparent 18px
+    );
+
+  opacity: 0.4;
+} */
+
+
+.scroll-container::-webkit-scrollbar {
+  height: 10px;
+}
+
+.scroll-container::-webkit-scrollbar-thumb {
+  background: #abdbe3;
+  border-radius: 5px;
+}
+
+/* Sections */
+.section {
+  min-width: 100vw;
+  padding:40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+    position: relative;
+    background: transparent;
+    z-index: 1;
+}
+
+.section h1 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #53627f;
+    z-index: 2;
+    position: relative;
+    transition: transform 0.15s ease-out;
+}
+
+.section p {
+  font-size: 20px;
+  max-width: 700px;
+  line-height: 1.2;
+    z-index: 2;
+    color: #53627f;
+    transition: transform 0.1s linear;
+}
+
+/* text parallax */
+.section h1,
+.section p {
+  position: relative;
+  will-change: transform;
+  transition: transform 0.1s linear, opacity 0.3s ease;
+}
+
+
+/* ✧ icy text glow ✧ 
+.section h1,
+.section p {
+  text-shadow: 0 1px 2px rgba(255,255,255,0.3);
+}
+*/
+
+.section.s1 {
+    position: relative;
+  
+}
+ 
+.section.s2 {
+    position: relative;
+   
+}
+
+.section.s3 {
+    position: relative;
+     
+}
+
+.section.s4 {
+    position: relative;
+    
+}
+
+.section.s5 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 127px;
+}
+
+.section.s8 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 424px;
+}
+
+.section.s9 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 80px;
+}
+
+.section.s1 {
+  position: relative;
+
+ /* background-image: url("imgs/central-park-skating.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+    opacity: 1;*/
+}
+
+
+/* ---- Skater images ---- */
+
+/*Axel Paulsen png*/
+.Axel-parallax {
+    position: absolute;
+    top: 16%;
+    left: 29%;
+    z-index: 1;
+    pointer-events: none;
+    transition: transform 0.6s ease-out;
+}
+
+.Axel-parallax img {
+    width: 30em;
+    height: auto;
+}
+
+.MadgeSyers {
+    position: absolute;
+    top: -4%;
+    left: 20%;
+    z-index: 1;
+    pointer-events: none;
+    transition: transform 0.4s ease-out;
+    
+}
+
+.MadgeSyers img {
+    width: 33em;
+    height: auto
+}
+
+.Salchow {
+    position: absolute;
+    top: -5%;
+    left: 34%;
+    z-index: 1;
+    pointer-events: none;
+    transition: transform 0.6s ease-out;
+    opacity: 90%;
+}
+
+.Salchow img {
+    width: 37em;
+    height: auto
+}
+
+/*Sonja Henie png*/
+.parallax-layer { 
+    
+    position:absolute;
+    top: 1%;   
+    left: 40%;  /*starting point from left*/
+    z-index: 1;
+    pointer-events: none;
+    transition: transform 0.5s ease-out;
+}
+
+.parallax-layer img {
+     width: 28em;
+    height: auto;
+    opacity: 90%;
+    /*filter: saturate(90%); maybe??*/
+
+}
+
+.Dickbutton {
+    position: absolute;
+    top: -9%;
+    left: -2%;
+    z-index: 1;
+    pointer-events: none;
+    transition: transform 0.3s ease-out;
+    opacity: 90%;
+}
+
+.Dickbutton img {
+    width: 88em;
+    height: auto
+}
+
+
+.Midori {
+    position: absolute;
+    top: -14%;
+    left: -19%;
+    z-index: 1;
+    pointer-events: none;
+    transition: transform 0.6s ease-out;
+    opacity: 90%;
+}
+
+.Midori img {
+    width: 32em;
+    height: auto
+}
+
+.Tonya {
+    position: absolute;
+    top: -13%;
+    left: -19%;
+    z-index: 1;
+    pointer-events: none;
+    transition: transform 0.6 ease-out;
+    opacity: 90%;
+}
+
+.Tonya img {
+    width: 32em;
+    height: auto
+}
+
+.NancyKerrigan {
+    position: absolute;
+    top: -9%;
+    left: 40%;
+    z-index: 1;
+    pointer-events: none;
+    transition: transform 0.6s ease-out;
+    opacity: 90%;
+}
+
+.NancyKerrigan img {
+    width: 29em;
+    height: auto
+}
+
+.SuryaBonaly1 {
+    position: absolute;
+    top: 10%;
+    left: -40%;
+    z-index: 1;
+    pointer-events: none;
+    transition: transform 0.6s ease-out;
+    opacity: 90%;
+}
+
+.SuryaBonaly1 img {
+    width: 69em;
+    height: auto
+}
+
+.SuryaBonaly2 {
+    position: absolute;
+    top: -10%;
+    left: 3%;
+    z-index: 1;
+    pointer-events: none;
+    transition: transform 0.6s ease-out;
+    opacity: 90%;
+}
+
+.SuryaBonaly2 img {
+    width: 52em;
+    height: auto
+}
+
+.Yuzuru {
+    position: absolute;
+    top: 24%;
+    left: 1%;
+    z-index: 1;
+    pointer-events: none;
+    transition: transform 0.6s ease-out;
+    opacity: 90%;
+}
+
+.Yuzuru img {
+    width: 55em;
+    height: auto
+}
+
+.IliaMalini {
+    position: absolute;
+    top: -19%;
+    left: 55%;
+    z-index: 1;
+    pointer-events: none;
+    transition: transform 0.6s ease-out;
+    opacity: 60%;
+}
+
+.IliaMalini img {
+    width: 35em;
+    height: auto
+}
+
+
+
+/* ₊˚｡⋆❆⋆｡˚₊  Reflections ₊˚｡⋆❆⋆｡˚₊ */
+
+/* Background Colors */
+/*.s1 { background: #e8f1f8; }
+.s2 { background: #dbe9f4; }
+.s3 { background: #cfdff0; }
+.s4 { background: #c3d6ec; }
+.s5 { background: #b7cde8; }*/
+
